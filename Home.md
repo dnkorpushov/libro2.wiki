@@ -1,4 +1,6 @@
-Libro2 - инструмент для упорядочения, переименования и конвертации в другие форматы файлов fb2 и epub. 
+### ![Libro2](https://github.com/dnkorpushov/libro2/blob/master/src/designer/libro2_32px.png)&nbsp;&nbsp;Libro2 
+
+Инструмент для упорядочения, переименования и конвертации в другие форматы файлов fb2 и epub. 
 Для конвертации необходим [fb2converter](https://github.com/rupor-github/fb2converter) от [rupor](https://github.com/rupor-github). 
 
 1. [[Установка программы]]
